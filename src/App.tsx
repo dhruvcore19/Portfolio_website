@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
 import { CaseStudyModal } from './components/CaseStudyModal';
+import { CertificateModal } from './components/CertificateModal';
 import { LexGraphShowcase } from './components/LexGraphShowcase';
 import { PortfolioChatbot } from './components/PortfolioChatbot';
 import {
@@ -33,6 +34,7 @@ export default function App() {
   const [skillFilter, setSkillFilter] = useState<SkillCategory>('all');
   const [certFilter, setCertFilter] = useState<CertFilter>('all');
   const [isModalOpen, setIsModalOpen] = useState<boolean>(false);
+  const [selectedCert, setSelectedCert] = useState<CertificationItem | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [copiedEmail, setCopiedEmail] = useState<boolean>(false);
   const [copiedPhone, setCopiedPhone] = useState<boolean>(false);
@@ -841,6 +843,10 @@ export default function App() {
                 {(['all', 'AI & LLM', 'Development', 'Programs & Workshops'] as CertFilter[]).map(
                   (filter) => {
                     const active = certFilter === filter;
+                    const count =
+                      filter === 'all'
+                        ? CERTIFICATIONS.length
+                        : CERTIFICATIONS.filter((c) => c.category === filter).length;
                     return (
                       <button
                         key={filter}
@@ -853,7 +859,7 @@ export default function App() {
                             : 'rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md cursor-pointer hover:opacity-90'
                         }
                       >
-                        {filter === 'all' ? `All (${CERTIFICATIONS.length})` : filter}
+                        {filter === 'all' ? `All (${count})` : `${filter} (${count})`}
                       </button>
                     );
                   },
@@ -861,31 +867,74 @@ export default function App() {
               </div>
             </div>
 
-            <div className="scene-perspective grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+            <div className="scene-perspective grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
               {visibleCerts.map((cert, idx) => (
                 <article
-                  key={`${cert.title}-${cert.issuer}`}
+                  key={cert.id}
                   data-tilt-origin={idx % 2 === 0 ? 'left' : 'right'}
                   onMouseMove={handleCardMouseMove}
                   onMouseLeave={handleCardMouseLeave}
-                  className="scroll-3d-card rounded-2xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant p-gutter-lg shadow-md flex flex-col justify-between gap-gutter-md"
+                  className="scroll-3d-card group rounded-2xl bg-light-surface-container-lowest/92 backdrop-blur-md border border-light-outline-variant p-gutter-md shadow-md flex flex-col justify-between gap-gutter-md"
                 >
-                  <div className="flex flex-col gap-gutter-xs">
-                    <span className="font-mono text-mono-sm text-light-secondary">
-                      {cert.category.toUpperCase()}
+                  <button
+                    type="button"
+                    onClick={() => setSelectedCert(cert)}
+                    aria-label={`Preview ${cert.title} certificate from ${cert.issuer}`}
+                    className="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-white border border-light-outline-variant/60 flex items-center justify-center p-2 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"
+                  >
+                    <img
+                      src={cert.previewImage}
+                      alt={`${cert.title} certificate from ${cert.issuer}`}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+                    />
+                    <span className="absolute inset-0 bg-light-on-surface/0 group-hover:bg-light-on-surface/10 transition-colors flex items-end justify-end p-2.5">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant px-2.5 py-1 font-mono text-mono-sm text-light-on-surface opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity shadow-sm">
+                        <span
+                          className="material-symbols-outlined text-label-lg"
+                          aria-hidden="true"
+                        >
+                          visibility
+                        </span>
+                        <span>Preview</span>
+                      </span>
                     </span>
+                  </button>
+
+                  <div className="flex flex-col gap-gutter-xs px-gutter-xs flex-1">
+                    <div className="flex items-center justify-between gap-gutter-sm">
+                      <span className="font-mono text-mono-sm text-light-secondary">
+                        {cert.category.toUpperCase()}
+                      </span>
+                      <span className="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">
+                        {cert.date}
+                      </span>
+                    </div>
                     <h3 className="font-title text-title-md text-light-on-surface text-balance">
                       {cert.title}
                     </h3>
-                  </div>
-
-                  <div className="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
                     <span className="font-body text-body-md text-light-on-surface-variant">
                       {cert.issuer}
                     </span>
-                    <span className="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">
-                      {cert.year}
-                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between gap-gutter-sm pt-gutter-sm px-gutter-xs border-t border-light-outline-variant/60">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedCert(cert)}
+                      className="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:underline cursor-pointer"
+                    >
+                      <span>View Certificate</span>
+                    </button>
+                    <a
+                      href={cert.fileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-mono text-mono-sm text-light-on-surface-variant hover:text-light-primary"
+                    >
+                      <span>{cert.fileType === 'pdf' ? 'PDF ↗' : 'IMG ↗'}</span>
+                    </a>
                   </div>
                 </article>
               ))}
@@ -1012,6 +1061,12 @@ export default function App() {
       <CaseStudyModal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
+      />
+
+      {/* Certificate Full-Size Inspection Modal */}
+      <CertificateModal
+        certificate={selectedCert}
+        onClose={() => setSelectedCert(null)}
       />
 
       {/* Resume-Grounded Gemini Portfolio Chatbot */}

@@ -36,16 +36,21 @@ HACKATHONS:
 - Code Clash DSU Hackathon (April 2026)
 - Project Viksit Bharat 2026 - National-Level Innovation Hackathon, Frontend Arena (Unstop, Aug 2026)
 
-CERTIFICATIONS & PROGRAMS:
-- Git Training - Simplilearn SkillUP (2026)
-- Java (Basic) - HackerRank (2026)
-- Introduction to Large Language Models - Google Cloud (2026)
-- Everyday AI Concepts - LinkedIn Learning (2026)
-- Generative AI: From Prompts to Partnership - LinkedIn Learning (2026)
-- Advanced Prompt Engineering with ChatGPT - upGrad (2026)
+CERTIFICATIONS & PROGRAMS (14 total):
+- Git Training - Simplilearn SkillUP (Dec 2026)
+- My 2027: Make It Happen Night - Google Student Ambassador Program (Dec 2026)
+- Everyday AI Concepts - LinkedIn Learning (Nov 2026)
+- Generative AI: From Prompts to Partnership - LinkedIn Learning (Nov 2026)
+- Java (Basic) - HackerRank (Nov 2026)
+- Introduction to Large Language Models - Google Cloud (Nov 2026)
+- Advanced Prompt Engineering with ChatGPT - upGrad (Jun 2026)
+- Programming in C - Infosys Springboard (Mar 2026)
+- Introduction to Symbolic Math with MATLAB - MathWorks Training Services (Mar 2026)
+- ChemTalk and Fun Activities - Dayananda Sagar University, ChemFun Club (Feb 2026)
 - CSS with AI - Unstop (2026)
-- My 2027: Make It Happen Night - Google Student Ambassador Program (2026)
-- Gemini Masterclass: Prompt Engineering Workshop - Google Student Ambassador Program (2025)`;
+- Python Fundamentals - Infosys Springboard (Nov 2025)
+- MATLAB Onramp - MathWorks Training Services (Oct 2025)
+- Gemini Masterclass: Prompt Engineering Workshop - Google Student Ambassador Program (Oct 2025)`;
 
 interface ChatMessage {
   role: 'user' | 'assistant';

@@ -1,0 +1,6 @@
+{
+  "name": "Marcus Chen — HCI & Product Design Portfolio",
+  "description": "Scenic 3D scroll portfolio showcase for Marcus Chen, a Carnegie Mellon HCI and Product Design student building wearable haptics, transit wayfinding, and physical-digital tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

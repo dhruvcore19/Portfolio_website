@@ -1,0 +1,750 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcus Chen — HCI &amp; Product Design Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="74a254104e1944af===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#780026',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9F1239',
+        'light-on-primary-container': '#FFADB6',
+        'light-secondary': '#456818',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C2ED8D',
+        'light-on-secondary-container': '#496D1C',
+        'light-tertiary': '#004231',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005C45',
+        'light-on-tertiary-container': '#88D2B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF6',
+        'light-surface-dim': '#D9DAD7',
+        'light-surface-bright': '#F9FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F0',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E5',
+        'light-surface-container-highest': '#E2E3DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#FDDADC',
+        'light-on-surface-variant': '#594143',
+        'light-outline': '#8C7072',
+        'light-outline-variant': '#E0BEC1',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#F0F1ED',
+        'light-inverse-primary': '#FFB2BA',
+        'dark-primary': '#FFB2BA',
+        'dark-on-primary': '#670020',
+        'dark-primary-container': '#9F1239',
+        'dark-on-primary-container': '#FFADB6',
+        'dark-secondary': '#A9D477',
+        'dark-on-secondary': '#1E3700',
+        'dark-secondary-container': '#305201',
+        'dark-on-secondary-container': '#9CC56A',
+        'dark-tertiary': '#8BD5B8',
+        'dark-on-tertiary': '#003829',
+        'dark-tertiary-container': '#005C45',
+        'dark-on-tertiary-container': '#88D2B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3DF',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3DF',
+        'dark-surface-variant': '#594143',
+        'dark-on-surface-variant': '#E0BEC1',
+        'dark-outline': '#A8898C',
+        'dark-outline-variant': '#594143',
+        'dark-inverse-surface': '#E2E3DF',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#B32446',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-tilt': '320ms',
+        'surface-enter': '420ms',
+        'drawer-slide': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-tilt': '0ms',
+        'surface-enter': '0ms',
+        'drawer-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-tilt': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'drawer-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .scene-perspective {
+      perspective: 1200px;
+      perspective-origin: 50% 45%;
+    }
+    .scroll-3d-card {
+      transform-style: preserve-3d;
+      will-change: transform, opacity;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), opacity 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .scroll-3d-layer {
+      transform: translateZ(24px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scroll-3d-card {
+        transform: none !important;
+        transition: none !important;
+      }
+      #scenic-bg-img {
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Fixed Scenic Parallax Backdrop -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none" aria-hidden="true">
+    <img id="scenic-bg-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB1oMkI8_Kquakk81X_iOLcWIImGhRo1rnSKRJIDsZWl16b0bzeqpH09h1zJSdfi-v-DG5Xfd4lDnPvmbk_W2lvBT2St_MjO7OmZK5cnT7GZzVPQNhcCVwQdv26Oe5APoqmvRWjo_8ceBXDHMkGIQH67yov3TkcjYfHSR19Bz1W742R4Zq7sxgHNXrEaSnYvn0ODcGCGK3dKFQ4aZaXOa5es4-_N4vWs7ln1kvIWNDwzsvZq-_h8mlj" alt="Misty alpine valley and pine ridges at golden morning hour" class="w-full h-full object-cover object-center scale-110 transition-transform duration-card-tilt ease-card-tilt" data-stitch-original-src="b7a80fed8d5fa715===../../images/scenic_backdrop.jpg">
+    <div class="absolute inset-0 bg-gradient-to-b from-light-surface/70 via-light-surface/30 to-light-surface/80"></div>
+  </div>
+
+  <!-- Main Shell -->
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Floating Pill Navigation -->
+    <header class="sticky top-0 z-40 px-gutter-md md:px-page-margin pt-gutter-lg">
+      <nav aria-label="Primary navigation" class="max-w-6xl mx-auto rounded-full bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant px-gutter-lg py-gutter-sm shadow-sm flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-full px-gutter-xs">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Marcus Chen</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#work" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Selected Work</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Background</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span id="depth-telemetry" data-design-text-token="mono-sm" class="hidden lg:inline-block font-mono text-mono-sm text-light-secondary bg-light-secondary-container/60 px-gutter-md py-gutter-xs rounded-full tabular-nums">
+            3D TILT · ON
+          </span>
+          <!-- COMPONENT: button-with-icon -->
+          <button id="toggle-3d-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-pressed="true" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_in_ar</span>
+            <span data-design-text-token="label-md" id="toggle-3d-label">3D Scroll: On</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1 max-w-6xl w-full mx-auto px-gutter-md md:px-page-margin py-section flex flex-col gap-section">
+
+      <!-- Split Floating Hero -->
+      <section aria-labelledby="hero-heading" class="scene-perspective grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center pt-gutter-md">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant rounded-2xl p-gutter-xl shadow-lg">
+          <!-- COMPONENT: chip-with-icon -->
+          <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container/70 text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+            <span class="material-symbols-outlined text-label-lg text-light-secondary" aria-hidden="true">school</span>
+            <span data-design-text-token="label-md">Carnegie Mellon HCI &amp; Product Design &#39;26</span>
+          </button>
+
+          <h1 id="hero-heading" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Designing tactile interfaces for physical spaces.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            I&#39;m Marcus Chen, a graduating Human-Computer Interaction student building wearable haptics, transit wayfinding systems, and physical-digital tools that stay calm in the real world.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <a href="#work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Explore Selected Work</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-surface-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg">Get in Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating 3D Student Profile Card -->
+        <div class="lg:col-span-5">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-tilt-origin="right" class="scroll-3d-card rounded-2xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant p-gutter-lg shadow-xl flex flex-col gap-gutter-md">
+            <div class="rounded-xl overflow-hidden bg-light-surface-container aspect-square max-h-72 w-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfZA7vZ5iYf-Ad-0UKHJFQELd3-BtvV18OHTYS3xJgiWdZJ7fuKXG_6xGsUP17t9ACOBQN3OSRVTtSwL8tZQzFODeiNNA103W058i7_i0jjL6QG-mu7zFE2TVQhyB43hk9ARJi6ShvOksOxcZOI_hs8A0GuQICwTZLaAWKSORFPjys0Y0u7fQXvlZZlslMfUpPGakwQbeA-Wsk_yDe2wFNDmndsPywzr4zi0rsKI6HgcQ90BU8Wdpq9Q" alt="Portrait of Marcus Chen in a sunlit university design studio" class="w-full h-full object-cover" data-stitch-original-src="1f461cdac6be86c8===../../images/student_portrait.jpg">
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GRADUATION</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">May 2026</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GPA</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">3.92 / 4.0</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">LOCATION</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pittsburgh</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Selected Work 3D Scroll Runway -->
+      <section id="work" aria-labelledby="work-heading" class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant rounded-2xl p-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">3D SCROLL RUNWAY · 2024–2025</span>
+            <h2 id="work-heading" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+              Selected Projects
+            </h2>
+          </div>
+
+          <!-- Discipline Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter projects by discipline">
+            <button data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-md">All Work</span>
+            </button>
+            <button data-filter="wearables" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+              <span data-design-text-token="label-md">Wearables</span>
+            </button>
+            <button data-filter="spatial" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+              <span data-design-text-token="label-md">Spatial UI</span>
+            </button>
+            <button data-filter="physical" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+              <span data-design-text-token="label-md">Physical Computing</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Perspective Project Cards -->
+        <div class="scene-perspective flex flex-col gap-gutter-xl">
+
+          <!-- Project 1 -->
+          <article data-category="wearables" data-project-id="pulseband" data-tilt-origin="left" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card scroll-3d-card rounded-2xl bg-light-surface-container-lowest/92 backdrop-blur-md border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 rounded-xl overflow-hidden bg-light-surface-container aspect-video">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuqv6RTZZkWX1L0MNTh7XRsEAIpweeIEBD95PBo4-8fi5lvGHM0MmCof6LqxxPLxeRjWP3ecLVCP08DArZwNIh6pWGsbCDAT1Q4-KNb_o-vsEl_UwhPP54bW8t7Zib9xaOXuujSQToTvaJKurfAkjJKTRwu3PHBxeRQu9OTHKMhP3aoMX9RbLAEXjpXlcwEgDz3vjLzfXYhUTaIGL4UFIzDbPAxtqGYAQ3JrsoCAtxxhPsoA0Vm_xuOao" alt="PulseBand Transit wrist-worn haptic navigation wearable prototype on travertine stone" class="w-full h-full object-cover" data-stitch-original-src="06b8119e12688979===../../images/project_wearable.jpg">
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md scroll-3d-layer">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">WEARABLES · FALL 2025</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">HCII STUDIO</span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                PulseBand Transit
+              </h3>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A wrist-worn tactile navigator that guides commuters through multi-level subway transfers using subtle directional haptic pulses—eliminating phone-staring in crowded stations.
+              </p>
+
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">42% faster platform transfers</span>
+                <button type="button" data-open-project="pulseband" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Project 2 (Alternating Layout) -->
+          <article data-category="spatial" data-project-id="atrium" data-tilt-origin="right" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card scroll-3d-card rounded-2xl bg-light-surface-container-lowest/92 backdrop-blur-md border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 lg:order-1 order-2 flex flex-col gap-gutter-md scroll-3d-layer">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">SPATIAL UI · SPRING 2025</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">TRANSIT LAB</span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Atrium Wayfinding
+              </h3>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                An architectural campus transit kiosk that pairs live bus telemetry with step-free indoor routing, designed for high-glare timber and glass atriums.
+              </p>
+
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Deployed in 3 CMU buildings</span>
+                <button type="button" data-open-project="atrium" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                </button>
+              </footer>
+            </div>
+
+            <div class="lg:col-span-7 lg:order-2 order-1 rounded-xl overflow-hidden bg-light-surface-container aspect-video">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZ6KBeT_gVsCx03ro9tKYi1c7gsI3hsACnCxlnRl7eJDdxBsUySxfh-tbNA8ub0jLgzobAf6gVduI9h__N6lN2nb_4gpQcKk0CiLSeYy1IDdbZQrtn64s-DrzZZzTDg_ThNMRFkvfeyP-KCwXStCABPVTyOJW2TmF8FXIg60gqt5X2TMQ79rXrWQfGiALWmxTVM2JzV7dw0MYj36ryRH5g396RRveThpqsN5WWhDOQ1raYqZuV4SPK4NW2" alt="Atrium Wayfinding architectural transit kiosk in a sunlit glass and timber campus station" class="w-full h-full object-cover" data-stitch-original-src="f87a0acfd1730edd===../../images/project_wayfinding.jpg">
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article data-category="physical" data-project-id="kinetix" data-tilt-origin="left" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card scroll-3d-card rounded-2xl bg-light-surface-container-lowest/92 backdrop-blur-md border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-7 rounded-xl overflow-hidden bg-light-surface-container aspect-video">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDeZEBoqQocGSPx-secPNT9_r_oEreEmeox9_bWOMlBkad27oEquAaOZEGNBIKFMAsdTeLAdvmsdmil86kziW9ugA03EU6Z4AuFTU7StiekHddtkgIXbzH736d25rOzzNKhYJHI-RiOcatATqAfAUoJistzx58MqmJOke_RUqBQN3eamSnwd7FqCzVD-X2-S4FuaE9offRN2ST3VbFLus-pmj9QuU6XhONIdfKsxh9rPx72gsRw8e9r6Q" alt="Kinetix Rotary Deck brushed aluminum spatial audio controller beside a laptop" class="w-full h-full object-cover" data-stitch-original-src="dab9b2f3db2bf605===../../images/project_tactile.jpg">
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-gutter-md scroll-3d-layer">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">PHYSICAL COMPUTING · 2024</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">INDEPENDENT</span>
+              </div>
+
+              <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Kinetix Rotary Deck
+              </h3>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A custom machined aluminum rotary controller with programmable magnetic detents that syncs over WebHID to sculpt 3D spatial audio fields in real time.
+              </p>
+
+              <footer class="flex items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant/60">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">WebHID + Three.js Companion</span>
+                <button type="button" data-open-project="kinetix" class="inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Inspect Case Study</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Academic Background & Toolkit -->
+      <section id="about" aria-labelledby="about-heading" class="scene-perspective grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <div data-tilt-origin="left" class="scroll-3d-card lg:col-span-7 rounded-2xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">ACADEMIC TIMELINE</span>
+            <h2 id="about-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Studio &amp; Research Experience
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Undergraduate Researcher · Morphing Matter Lab</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Prototyped programmable haptic textiles and low-power wearable actuators.</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0 tabular-nums">2024–2025</span>
+            </div>
+
+            <div class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant/60">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Product Design Intern · Civic Transit Systems</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Redesigned accessibility routing flows for 14 regional rail kiosks.</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0 tabular-nums">Summer 2025</span>
+            </div>
+
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Teaching Assistant · Physical Computing (16-223)</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mentored 45 sophomores on sensor fusion, PCB layout, and interactive enclosures.</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant shrink-0 tabular-nums">2024–Present</span>
+            </div>
+          </div>
+        </div>
+
+        <div data-tilt-origin="right" class="scroll-3d-card lg:col-span-5 rounded-2xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant p-gutter-xl shadow-lg flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">CAPABILITIES</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Tools &amp; Methods
+            </h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Bridging rapid physical fabrication with production-ready front-end engineering.
+            </p>
+            <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">Figma Systems</span>
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">Three.js &amp; WebGL</span>
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">SwiftUI</span>
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">Arduino &amp; C++</span>
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">CAD &amp; CNC</span>
+              <span data-design-text-token="label-md" class="rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-md">Usability Testing</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-light-outline-variant/60 flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">B.S. HCI · Minor in Robotics</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">CMU &#39;26</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Footer Card -->
+      <footer id="contact" class="scene-perspective pb-gutter-xl">
+        <div class="scroll-3d-card rounded-2xl bg-light-surface-container-lowest/92 backdrop-blur-md border border-light-outline-variant p-gutter-xl shadow-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AVAILABLE MAY 2026</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              Let&#39;s build thoughtful tools together.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">
+              Seeking full-time Product Designer and Design Technologist roles starting Summer 2026.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <button id="copy-email-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-lg" id="copy-email-label">Copy marcus.chen@cmu.edu</span>
+            </button>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Case Study Inspection Modal -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="case-study-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-title" aria-describedby="modal-subtitle modal-body" class="rounded-2xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-xl max-w-2xl w-full shadow-2xl backdrop:bg-light-inverse-surface/45 backdrop:backdrop-blur-sm">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span id="modal-tag" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">CASE STUDY</span>
+        <h2 id="modal-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Project Title</h2>
+        <p id="modal-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Project summary</p>
+      </div>
+      <button id="close-modal-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container shrink-0">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div id="modal-body" class="flex flex-col gap-gutter-md mb-gutter-xl">
+      <div class="rounded-xl overflow-hidden bg-light-surface-container aspect-video">
+        <img id="modal-img" src alt class="w-full h-full object-cover">
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md bg-light-surface-container-low rounded-xl p-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">OUTCOME</span>
+          <p id="modal-outcome" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Outcome metric</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">STACK</span>
+          <p id="modal-stack" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Hardware &amp; Software</p>
+        </div>
+      </div>
+      <p id="modal-details" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+        Full process notes.
+      </p>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant/60">
+      <button id="modal-close-footer" type="button" class="rounded-full border border-light-outline-variant px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container">
+        <span data-design-text-token="label-lg">Close Preview</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script data-stitch-original-script="06b8119e12688979===../../images/project_wearable.jpg|||f87a0acfd1730edd===../../images/project_wayfinding.jpg|||dab9b2f3db2bf605===../../images/project_tactile.jpg">
+    (function () {
+      var is3DEnabled = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.scroll-3d-card'));
+      var scenicBg = document.getElementById('scenic-bg-img');
+      var telemetryEl = document.getElementById('depth-telemetry');
+      var toggleBtn = document.getElementById('toggle-3d-btn');
+      var toggleLabel = document.getElementById('toggle-3d-label');
+
+      function update3DScroll() {
+        var vh = window.innerHeight || 900;
+        var scrollY = window.scrollY || window.pageYOffset || 0;
+
+        if (scenicBg && is3DEnabled) {
+          var bgOffset = Math.min(scrollY * 0.08, 140);
+          var bgScale = 1.10 + Math.min(scrollY * 0.00008, 0.08);
+          scenicBg.style.transform = 'translate3d(0, -' + bgOffset.toFixed(1) + 'px, 0) scale(' + bgScale.toFixed(4) + ')';
+        } else if (scenicBg) {
+          scenicBg.style.transform = 'scale(1.05)';
+        }
+
+        cards.forEach(function (card) {
+          if (card.classList.contains('hidden')) return;
+          if (!is3DEnabled) {
+            card.style.transform = 'none';
+            card.style.opacity = '1';
+            return;
+          }
+          var rect = card.getBoundingClientRect();
+          var cardCenter = rect.top + rect.height / 2;
+          var norm = (cardCenter - vh / 2) / (vh * 0.75);
+          norm = Math.max(-1.2, Math.min(1.2, norm));
+
+          var origin = card.getAttribute('data-tilt-origin') || 'left';
+          var dir = origin === 'right' ? -1 : 1;
+
+          var rotateX = (-norm * 8.5).toFixed(2);
+          var rotateY = (norm * 5.0 * dir).toFixed(2);
+          var translateZ = (-Math.abs(norm) * 42).toFixed(1);
+          var scale = (1 - Math.abs(norm) * 0.035).toFixed(4);
+
+          card.style.transform =
+            'translate3d(0, 0, ' + translateZ + 'px) rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) scale(' + scale + ')';
+          card.style.opacity = '1';
+        });
+
+        if (telemetryEl) {
+          if (!is3DEnabled) {
+            telemetryEl.textContent = '3D TILT · OFF';
+          } else {
+            var depthPct = Math.min(100, Math.round((scrollY / Math.max(1, document.body.scrollHeight - vh)) * 100));
+            telemetryEl.textContent = 'DEPTH · ' + depthPct + '%';
+          }
+        }
+      }
+
+      var ticking = false;
+      function onScroll() {
+        if (!ticking) {
+          window.requestAnimationFrame(function () {
+            update3DScroll();
+            ticking = false;
+          });
+          ticking = true;
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      update3DScroll();
+
+      // Interactive mouse tilt on hover
+      cards.forEach(function (card) {
+        card.addEventListener('mousemove', function (e) {
+          if (!is3DEnabled) return;
+          var rect = card.getBoundingClientRect();
+          var x = (e.clientX - rect.left) / rect.width - 0.5;
+          var y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform =
+            'translate3d(0, -4px, 16px) rotateX(' + (-y * 6).toFixed(2) + 'deg) rotateY(' + (x * 6).toFixed(2) + 'deg) scale(1.01)';
+        });
+        card.addEventListener('mouseleave', function () {
+          update3DScroll();
+        });
+      });
+
+      // Toggle 3D Scroll button
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          is3DEnabled = !is3DEnabled;
+          toggleBtn.setAttribute('aria-pressed', String(is3DEnabled));
+          if (toggleLabel) {
+            toggleLabel.textContent = is3DEnabled ? '3D Scroll: On' : '3D Scroll: Off';
+          }
+          update3DScroll();
+        });
+      }
+
+      // Discipline filter chips
+      var filterChips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+      var projectCards = Array.prototype.slice.call(document.querySelectorAll('.project-card'));
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var target = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', String(active));
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary';
+            } else {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-md transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary';
+            }
+          });
+          projectCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (target === 'all' || cat === target) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+          update3DScroll();
+        });
+      });
+
+      // Case Study Modal Data
+      var projects = {
+        pulseband: {
+          tag: 'WEARABLES · FALL 2025',
+          title: 'PulseBand Transit',
+          subtitle: 'Wrist-worn haptic wayfinding for crowded urban rail transfers.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrBuqv6RTZZkWX1L0MNTh7XRsEAIpweeIEBD95PBo4-8fi5lvGHM0MmCof6LqxxPLxeRjWP3ecLVCP08DArZwNIh6pWGsbCDAT1Q4-KNb_o-vsEl_UwhPP54bW8t7Zib9xaOXuujSQToTvaJKurfAkjJKTRwu3PHBxeRQu9OTHKMhP3aoMX9RbLAEXjpXlcwEgDz3vjLzfXYhUTaIGL4UFIzDbPAxtqGYAQ3JrsoCAtxxhPsoA0Vm_xuOao',
+          alt: 'PulseBand Transit wearable prototype',
+          outcome: '42% faster platform transfers across 18 commuter trials',
+          stack: 'nRF52 BLE, Linear Resonant Actuators, SwiftUI',
+          details: 'Designed and fabricated a dual-actuator wrist strap that encodes turn direction and train arrival urgency into distinct tactile rhythms. Field-tested with 18 Pittsburgh commuters during peak rush hour.'
+        },
+        atrium: {
+          tag: 'SPATIAL UI · SPRING 2025',
+          title: 'Atrium Wayfinding',
+          subtitle: 'High-contrast architectural transit totem for sunlit campus buildings.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAZ6KBeT_gVsCx03ro9tKYi1c7gsI3hsACnCxlnRl7eJDdxBsUySxfh-tbNA8ub0jLgzobAf6gVduI9h__N6lN2nb_4gpQcKk0CiLSeYy1IDdbZQrtn64s-DrzZZzTDg_ThNMRFkvfeyP-KCwXStCABPVTyOJW2TmF8FXIg60gqt5X2TMQ79rXrWQfGiALWmxTVM2JzV7dw0MYj36ryRH5g396RRveThpqsN5WWhDOQ1raYqZuV4SPK4NW2',
+          alt: 'Atrium Wayfinding campus kiosk',
+          outcome: 'Deployed across 3 Carnegie Mellon campus hubs',
+          stack: 'TypeScript, Mapbox Vector Tiles, E-Ink + OLED',
+          details: 'Built a glanceable split-plane transit display calibrated for harsh afternoon window glare. Prioritizes step-free elevator paths and live shuttle headways within a 2-second scan.'
+        },
+        kinetix: {
+          tag: 'PHYSICAL COMPUTING · 2024',
+          title: 'Kinetix Rotary Deck',
+          subtitle: 'Machined aluminum spatial audio controller with dynamic magnetic detents.',
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDeZEBoqQocGSPx-secPNT9_r_oEreEmeox9_bWOMlBkad27oEquAaOZEGNBIKFMAsdTeLAdvmsdmil86kziW9ugA03EU6Z4AuFTU7StiekHddtkgIXbzH736d25rOzzNKhYJHI-RiOcatATqAfAUoJistzx58MqmJOke_RUqBQN3eamSnwd7FqCzVD-X2-S4FuaE9offRN2ST3VbFLus-pmj9QuU6XhONIdfKsxh9rPx72gsRw8e9r6Q',
+          alt: 'Kinetix Rotary Deck hardware controller',
+          outcome: 'Featured at CMU HCII Spring Showcase 2024',
+          stack: 'Brushless Gimbal Motor, WebHID, Three.js',
+          details: 'Engineered a programmable force-feedback dial that shifts physical resistance between smooth pan, 12-step quantized EQ, and spring-return scrub modes via WebHID.'
+        }
+      };
+
+      var modal = document.getElementById('case-study-modal');
+      var closeModalBtn = document.getElementById('close-modal-btn');
+      var modalCloseFooter = document.getElementById('modal-close-footer');
+      var openBtns = Array.prototype.slice.call(document.querySelectorAll('[data-open-project]'));
+
+      openBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-open-project');
+          var data = projects[id];
+          if (!data || !modal) return;
+          document.getElementById('modal-tag').textContent = data.tag;
+          document.getElementById('modal-title').textContent = data.title;
+          document.getElementById('modal-subtitle').textContent = data.subtitle;
+          var modalImg = document.getElementById('modal-img');
+          modalImg.src = data.img;
+          modalImg.alt = data.alt;
+          document.getElementById('modal-outcome').textContent = data.outcome;
+          document.getElementById('modal-stack').textContent = data.stack;
+          document.getElementById('modal-details').textContent = data.details;
+          if (typeof modal.showModal === 'function') {
+            modal.showModal();
+          }
+        });
+      });
+
+      function closeModal() {
+        if (modal && typeof modal.close === 'function') {
+          modal.close();
+        }
+      }
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+      if (modalCloseFooter) modalCloseFooter.addEventListener('click', closeModal);
+
+      // Copy Email button
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('marcus.chen@cmu.edu').catch(function () {});
+          }
+          copyLabel.textContent = 'Copied marcus.chen@cmu.edu';
+          setTimeout(function () {
+            copyLabel.textContent = 'Copy marcus.chen@cmu.edu';
+          }, 2200);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -187,8 +187,10 @@ async function startServer() {
 
     const wantsStream = req.headers.accept?.includes('text/event-stream');
     let clientClosed = false;
-    req.on('close', () => {
-      clientClosed = true;
+    res.on('close', () => {
+      if (!res.writableEnded) {
+        clientClosed = true;
+      }
     });
 
     try {

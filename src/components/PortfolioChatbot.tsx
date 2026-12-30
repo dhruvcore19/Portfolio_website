@@ -160,11 +160,20 @@ export function PortfolioChatbot() {
             const jsonText = line.slice(5).trim();
             if (!jsonText) continue;
 
-            const payload = JSON.parse(jsonText) as {
+            let payload: {
               delta?: string;
               error?: string;
               done?: boolean;
             };
+            try {
+              payload = JSON.parse(jsonText) as {
+                delta?: string;
+                error?: string;
+                done?: boolean;
+              };
+            } catch {
+              continue;
+            }
 
             if (payload.error) {
               throw new Error(payload.error);

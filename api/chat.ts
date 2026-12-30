@@ -180,8 +180,12 @@ export default async function handler(
 
   const ai = getAiClient();
   if (!ai) {
+    console.warn(
+      '[/api/chat] GEMINI_API_KEY is not set in this deployment environment.',
+    );
     sendJson(res, 503, {
-      error: 'The assistant is temporarily unavailable. Please reach out via email.',
+      error:
+        'The assistant is temporarily unavailable. Please reach out via email.',
     });
     return;
   }
@@ -210,8 +214,10 @@ export default async function handler(
   const wantsStream =
     typeof acceptHeader === 'string' && acceptHeader.includes('text/event-stream');
   let clientClosed = false;
-  req.on('close', () => {
-    clientClosed = true;
+  res.on('close', () => {
+    if (!res.writableEnded) {
+      clientClosed = true;
+    }
   });
 
   try {
@@ -221,6 +227,7 @@ export default async function handler(
       res.setHeader('Cache-Control', 'no-cache, no-transform');
       res.setHeader('Connection', 'keep-alive');
       res.setHeader('X-Accel-Buffering', 'no');
+      res.flushHeaders?.();
 
       const stream = await ai.interactions.create({
         model: 'gemini-3.5-flash-lite',

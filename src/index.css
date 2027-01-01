@@ -223,16 +223,6 @@ html {
   transform: translateZ(24px);
 }
 
-/* Native dialog backdrop styling matching Stitch modal */
-dialog#case-study-modal {
-  margin: auto;
-}
-
-dialog#case-study-modal::backdrop {
-  background-color: color-mix(in srgb, var(--color-light-inverse-surface) 45%, transparent);
-  backdrop-filter: blur(4px);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
